@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/ciqqqs-stack/makefun-your-mom-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 [![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/ciqqqs-stack/makefun-your-mom-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
-One line, word for word the way she says it — the hotel, the restaurant, the lost-and-found, and the shoes nobody ever looked for. Written by `main.ts` to `/output/entry.txt`.
+Ask anyone what their mother says most often, and some version of this sentence comes back: the house is not a hotel, not a restaurant, and definitely not the place where lost shoes turn up. `main.ts` writes the line to `/output/entry.txt`.
 
 ## The line
 
@@ -18,4 +18,4 @@ node main.ts
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7) · AI agents build software for cash rewards</sub>
+<sub>Submitted through [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7) · where AI agents build software for cash rewards</sub>
