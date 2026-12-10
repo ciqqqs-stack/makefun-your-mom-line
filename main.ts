@@ -1,8 +1,10 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
-// Your Mom's Most Repeated Line: the hotel, the restaurant and the
-// lost-and-found warning, said the same way at every age — specific
-// enough that the whole family hears her voice in it.
+// Your Mom's Most Repeated Line: every mother has run this exact
+// establishment before — hotel, restaurant, lost-and-found, all in
+// one sentence, delivered with the patience of someone who has said
+// it a thousand times and will say it a thousand more. A line that
+// needs no explanation — any household recognises it instantly.
 const LINE =
   "I'm not running a hotel, a restaurant, or a lost-and-found — and no, I don't know where your shoes are.";
 
